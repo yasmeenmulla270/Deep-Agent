@@ -1,0 +1,150 @@
+{
+  "research_sessions": [
+    {
+      "query": "AI in real life",
+      "summary": "Comprehensive Research Analysis: AI in Real Life\n\nArtificial Intelligence (AI) is a rapidly evolving field that is increasingly permeating various aspects of real life. The research synthesized from v",
+      "report_file": "deep_research_report_20260202_112530.md",
+      "timestamp": "2026-02-02T11:25:30.702527"
+    },
+    {
+      "query": "openclaw the recent AI assistant",
+      "summary": "Comprehensive Research Analysis: OpenClaw AI Assistant\n\n1. Key Themes and Insights:\n\nOpenClaw, the recent AI assistant, is a significant development in the field of artificial intelligence, with poten",
+      "report_file": "deep_research_report_20260202_115024.md",
+      "timestamp": "2026-02-02T11:50:24.876592"
+    },
+    {
+      "query": "AI in customer support",
+      "summary": "Comprehensive Research Analysis: AI in Customer Support\n\n1. Key Themes and Patterns:\n\nThe application of Artificial Intelligence (AI) in customer support is a rapidly growing field, driven by the incr",
+      "report_file": "deep_research_report_20260202_130504.md",
+      "timestamp": "2026-02-02T13:05:04.066137"
+    },
+    {
+      "query": "ChatGPT and its pros and cons",
+      "summary": "Comprehensive Research Analysis: ChatGPT and its Pros and Cons\n\n1. Overview:\nChatGPT, developed by OpenAI, is an advanced language model that uses machine learning techniques to generate human-like te",
+      "report_file": "deep_research_report_20260202_142328.md",
+      "timestamp": "2026-02-02T14:23:28.050258"
+    },
+    {
+      "query": "make a research on how AI is effecting the human capacity of brain",
+      "summary": "Comprehensive Research Analysis: Impact of AI on Human Brain Capacity\n\nKey Themes and Patterns:\n\n1. Interdisciplinary Research: The impact of AI on human brain capacity is a multidisciplinary research",
+      "report_file": "deep_research_report_20260202_155405.md",
+      "timestamp": "2026-02-02T15:54:05.117442"
+    },
+    {
+      "query": "blockchain",
+      "summary": "Comprehensive Research Analysis: Blockchain\n\n1. Key Themes and Patterns:\n\nBlockchain technology has emerged as a transformative force across various sectors, including finance, supply chain, healthcar",
+      "report_file": "deep_research_report_20260202_162531.md",
+      "timestamp": "2026-02-02T16:25:31.001996"
+    },
+    {
+      "query": "Role of AI in todays era",
+      "summary": "Comprehensive Research Analysis: Role of AI in Today's Era\n\n1. Key Themes and Patterns:\n\nThe role of AI in today's era is multifaceted and rapidly evolving. It is being implemented across various sect",
+      "report_file": "deep_research_report_20260202_163404.md",
+      "timestamp": "2026-02-02T16:34:04.158631"
+    },
+    {
+      "query": "openclaw",
+      "summary": "Comprehensive Research Analysis: OpenCLAW\n\nUpon synthesizing the tool-based research and subagent analyses, it is clear that there is a significant discrepancy in the understanding of the term \"OpenCL",
+      "report_file": "deep_research_report_20260202_163855.md",
+      "timestamp": "2026-02-02T16:38:55.832299"
+    },
+    {
+      "query": "Role of Gen AI in content creation",
+      "summary": "Comprehensive Research Analysis: Role of Gen AI in Content Creation\n\n1. Key Themes and Patterns:\n\nThe role of General Artificial Intelligence (Gen AI) in content creation is a rapidly evolving field w",
+      "report_file": "deep_research_report_20260203_100156.md",
+      "timestamp": "2026-02-03T10:01:56.079783"
+    },
+    {
+      "query": "chatGPT and its uses",
+      "summary": "Comprehensive Research Analysis: chatGPT and its Uses\n\n1. Key Themes and Insights:\n\nChatGPT, a variant of the Generative Pretrained Transformer (GPT) model developed by OpenAI, has seen widespread ado",
+      "report_file": "deep_research_report_20260203_122338.md",
+      "timestamp": "2026-02-03T12:23:38.245717"
+    },
+    {
+      "query": "AI and its role in content creation",
+      "summary": "Research Analysis: AI and its Role in Content Creation\n\n1. Key Themes and Patterns:\n\nThe role of AI in content creation is a rapidly evolving field with significant potential for growth. The key theme",
+      "report_file": "deep_research_report_20260203_123847.md",
+      "timestamp": "2026-02-03T12:38:47.130756"
+    },
+    {
+      "query": "climate change solution",
+      "summary": "Comprehensive Research Analysis: Climate Change Solutions\n\nKey Themes and Insights:\n\n1. **Technological Feasibility and Implementation**: The research indicates that renewable energy technologies such",
+      "report_file": "deep_research_report_20260203_163702.md",
+      "timestamp": "2026-02-03T16:37:02.134283"
+    },
+    {
+      "query": "indian democarcy",
+      "summary": "Comprehensive Research Analysis: Indian Democracy\n\n1. Key Themes and Patterns:\n\nThe research on Indian democracy reveals several key themes and patterns. The most prominent among these are the structu",
+      "report_file": "deep_research_report_20260203_165204.md",
+      "timestamp": "2026-02-03T16:52:04.904436"
+    }
+  ],
+  "insights": [
+    {
+      "insight": "Research initiated for: AI in real life",
+      "category": "research",
+      "timestamp": "2026-02-02T11:24:30.906266"
+    },
+    {
+      "insight": "Research initiated for: openclaw the recent AI assistant",
+      "category": "research",
+      "timestamp": "2026-02-02T11:49:32.973661"
+    },
+    {
+      "insight": "Research initiated for: AI in customer support",
+      "category": "research",
+      "timestamp": "2026-02-02T13:03:41.890096"
+    },
+    {
+      "insight": "Research initiated for: ChatGPT and its pros and cons",
+      "category": "research",
+      "timestamp": "2026-02-02T14:22:08.270308"
+    },
+    {
+      "insight": "Research initiated for: make a research on how AI is effecting the human capacity of brain",
+      "category": "research",
+      "timestamp": "2026-02-02T15:53:00.335962"
+    },
+    {
+      "insight": "Research initiated for: blockchain",
+      "category": "research",
+      "timestamp": "2026-02-02T16:24:16.654641"
+    },
+    {
+      "insight": "Research initiated for: Role of AI in todays era",
+      "category": "research",
+      "timestamp": "2026-02-02T16:32:54.911043"
+    },
+    {
+      "insight": "Research initiated for: openclaw",
+      "category": "research",
+      "timestamp": "2026-02-02T16:37:56.234249"
+    },
+    {
+      "insight": "Research initiated for: Role of Gen AI in content creation",
+      "category": "research",
+      "timestamp": "2026-02-03T10:00:43.645046"
+    },
+    {
+      "insight": "Research initiated for: chatGPT and its uses",
+      "category": "research",
+      "timestamp": "2026-02-03T12:22:30.895490"
+    },
+    {
+      "insight": "Research initiated for: AI and its role in content creation",
+      "category": "research",
+      "timestamp": "2026-02-03T12:37:48.396206"
+    },
+    {
+      "insight": "Research initiated for: climate change solution",
+      "category": "research",
+      "timestamp": "2026-02-03T16:35:52.632448"
+    },
+    {
+      "insight": "Research initiated for: indian democarcy",
+      "category": "research",
+      "timestamp": "2026-02-03T16:50:51.379150"
+    }
+  ],
+  "created": "2026-02-02T11:23:42.476723"
+}
